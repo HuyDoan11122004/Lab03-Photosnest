@@ -147,7 +147,3 @@ Nhật ký kiểm thử sản phẩm được ghi tại [CHANGES.md](CHANGES.md)
 
 Chưa xác nhận trên Safari/Firefox, thiết bị cảm ứng thật hoặc bước lưu download qua hộp thoại xuống ổ đĩa.
 
-
-## 9. Nguồn tham khảo
-
-Bài thực hành dựa trên **WDLab03 – HTML CSS Management Applications (Instruction)** và **(Requirement)** của môn Thiết Kế Web. Travel memory được cá nhân hóa từ PhotoNest; study space được xây dựng với chủ đề và bố cục riêng.
