@@ -147,17 +147,6 @@ Nhật ký kiểm thử sản phẩm được ghi tại [CHANGES.md](CHANGES.md)
 
 Chưa xác nhận trên Safari/Firefox, thiết bị cảm ứng thật hoặc bước lưu download qua hộp thoại xuống ổ đĩa.
 
-## 8. Phạm vi đưa lên GitHub
-
-Thư mục báo cáo `Report/` được giữ trên máy và đã được khai báo bỏ qua trong `.gitignore`:
-
-```gitignore
-/Report/
-```
-
-Quy tắc này loại toàn bộ nội dung trong `Report/`, gồm nguồn LaTeX, ảnh minh chứng, PDF và tệp biên dịch, khỏi các tệp **chưa được Git theo dõi** khi thêm source vào repository. Các ứng dụng vẫn chạy độc lập, không cần thư mục báo cáo.
-
-Nếu `Report/` đã được Git theo dõi từ trước, chỉ thêm `.gitignore` sẽ không tự bỏ các tệp đó khỏi phần đang được theo dõi; cần xử lý riêng trước khi push. Không xóa thư mục cục bộ chỉ để loại nó khỏi repository.
 
 ## 9. Nguồn tham khảo
 
