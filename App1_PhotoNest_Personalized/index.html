@@ -1,0 +1,440 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Travel memory — sổ hình kiến trúc và hành trình, sử dụng hoàn toàn ngoại tuyến.">
+  <title>Travel memory | Sổ hình kiến trúc & du lịch</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#gallery">Đến thư viện hình</a>
+<div class="app">
+  <!-- Chuyển sidebar mẫu thành masthead ngang, giữ các đích điều hướng. -->
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Travel memory — trang chủ"><span class="brand-icon" aria-hidden="true">▱</span><span>Travel memory<small>SỔ HÌNH & HÀNH TRÌNH</small></span></a>
+    <nav class="nav-links" aria-label="Điều hướng chính">
+      <a href="#gallery">Thư viện hình</a>
+      <a href="#collections">Bộ sưu tập</a>
+      <a href="#add-photo">Biểu mẫu ảnh <span aria-hidden="true">↗</span></a>
+    </nav>
+    <span class="offline-label">● Ngoại tuyến</span>
+  </header>
+  <main class="content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <span class="overline">NHẬT KÝ THỊ GIÁC / TẬP 01</span>
+        <h1 id="hero-title">Đi xa.<br>Nhìn kỹ.<br><em>Giữ một nếp nhà.</em></h1>
+        <p>Sổ hình dành cho người yêu kiến trúc và những chuyến đi. Theo dấu mái ngói, ô cửa và những nhịp cầu trên khắp Việt Nam.</p>
+        <a class="btn btn-primary" href="#gallery">Mở sổ hình <span aria-hidden="true">↗</span></a>
+        <dl class="summary" aria-label="Tổng quan bộ dữ liệu mẫu">
+          <div><dt>Hình minh họa</dt><dd>12</dd></div>
+          <div><dt>Chủ đề</dt><dd>04</dd></div>
+          <div><dt>Bộ sưu tập</dt><dd>04</dd></div>
+        </dl>
+      </div>
+      <figure class="hero-art">
+        <img src="assets/hien-nha-hoi-an.svg" alt="Minh họa ngôi nhà tường vàng, mái ngói đỏ và chiếc đèn lồng tại Hội An" width="800" height="600">
+        <figcaption><span>01 / HIÊN NHÀ HỘI AN</span><a href="#photo-1">Xem câu chuyện ↗</a></figcaption>
+      </figure>
+    </section>
+    <section class="library-section" id="gallery" aria-labelledby="gallery-title">
+      <div class="section-head"><div><span class="overline">BỘ SƯU TẬP THỊ GIÁC</span><h2 id="gallery-title">Những nơi đã đi qua <span class="count-badge">12 hình mẫu</span></h2></div><p>Tất cả là SVG tự vẽ.<br>Chọn một hình để xem & tải.</p></div>
+      <!-- Hai nhóm radio độc lập cùng đứng trước gallery-grid để lọc giao nhau bằng ~. -->
+      <div class="filter-wrap">
+        <input class="filter-input theme-input" type="radio" id="filter-all" name="filter" value="all" checked>
+        <input class="filter-input theme-input" type="radio" id="filter-old" name="filter" value="old">
+        <input class="filter-input theme-input" type="radio" id="filter-modern" name="filter" value="modern">
+        <input class="filter-input theme-input" type="radio" id="filter-bridge" name="filter" value="bridge">
+        <input class="filter-input theme-input" type="radio" id="filter-heritage" name="filter" value="heritage">
+        <input class="filter-input region-input" type="radio" id="region-all" name="region" value="all" checked>
+        <input class="filter-input region-input" type="radio" id="region-north" name="region" value="north">
+        <input class="filter-input region-input" type="radio" id="region-central" name="region" value="central">
+        <input class="filter-input region-input" type="radio" id="region-south" name="region" value="south">
+        <p class="filter-heading" id="theme-filter-title">Chủ đề</p>
+        <div class="filter-bar theme-bar" role="group" aria-labelledby="theme-filter-title">
+          <label for="filter-all">Tất cả <span>12</span></label>
+          <label for="filter-old">Kiến trúc cổ <span>03</span></label>
+          <label for="filter-modern">Hiện đại <span>03</span></label>
+          <label for="filter-bridge">Cầu &amp; đường <span>03</span></label>
+          <label for="filter-heritage">Di sản <span>03</span></label>
+        </div>
+        <p class="filter-heading" id="region-filter-title">Vùng miền</p>
+        <div class="filter-bar region-bar" role="group" aria-labelledby="region-filter-title">
+          <label for="region-all">Tất cả vùng <span>12</span></label>
+          <label for="region-north">Miền Bắc <span>02</span></label>
+          <label for="region-central">Miền Trung &amp; Tây Nguyên <span>09</span></label>
+          <label for="region-south">Miền Nam <span>01</span></label>
+        </div>
+        <p class="filter-help">Chọn chủ đề và vùng miền để lọc kết hợp. Số bên nhãn là tổng của từng nhóm trong 12 hình mẫu.</p>
+        <div class="gallery-grid">
+          <article class="photo-card category-old featured" data-region="central">
+            <a class="photo-preview" href="#photo-1" aria-label="Xem chi tiết Hiên nhà Hội An">
+              <img src="assets/hien-nha-hoi-an.svg" alt="Mái ngói đất nung, tường vàng và khoảng hiên yên tĩnh." width="800" height="600" loading="lazy">
+              <span class="view-indicator" aria-hidden="true">↗</span>
+              <span class="image-number" aria-hidden="true">01</span>
+            </a>
+            <div class="photo-caption">
+              <div><p>Kiến trúc cổ / Hội An</p><h3>Hiên nhà Hội An</h3></div>
+              <a class="download-link" href="assets/hien-nha-hoi-an.svg" download="hien-nha-hoi-an.svg" aria-label="Tải minh họa Hiên nhà Hội An">↓</a>
+            </div>
+          </article>
+          <article class="photo-card category-old" data-region="central">
+            <a class="photo-preview" href="#photo-2" aria-label="Xem chi tiết Nhà gỗ trên đồi">
+              <img src="assets/nha-go-da-lat.svg" alt="Nếp nhà gỗ nép giữa những tán thông trên triền dốc." width="800" height="600" loading="lazy">
+              <span class="view-indicator" aria-hidden="true">↗</span>
+              <span class="image-number" aria-hidden="true">02</span>
+            </a>
+            <div class="photo-caption">
+              <div><p>Kiến trúc cổ / Đà Lạt</p><h3>Nhà gỗ trên đồi</h3></div>
+              <a class="download-link" href="assets/nha-go-da-lat.svg" download="nha-go-da-lat.svg" aria-label="Tải minh họa Nhà gỗ trên đồi">↓</a>
+            </div>
+          </article>
+          <article class="photo-card category-old" data-region="north">
+            <a class="photo-preview" href="#photo-3" aria-label="Xem chi tiết Ô cửa phố cũ">
+              <img src="assets/o-cua-ha-noi.svg" alt="Nhịp cửa vòm và ban công xanh của một góc phố cũ." width="800" height="600" loading="lazy">
+              <span class="view-indicator" aria-hidden="true">↗</span>
+              <span class="image-number" aria-hidden="true">03</span>
+            </a>
+            <div class="photo-caption">
+              <div><p>Kiến trúc cổ / Hà Nội</p><h3>Ô cửa phố cũ</h3></div>
+              <a class="download-link" href="assets/o-cua-ha-noi.svg" download="o-cua-ha-noi.svg" aria-label="Tải minh họa Ô cửa phố cũ">↓</a>
+            </div>
+          </article>
+          <article class="photo-card category-modern" data-region="south">
+            <a class="photo-preview" href="#photo-4" aria-label="Xem chi tiết Tháp bên sông">
+              <img src="assets/thap-ben-song.svg" alt="Các khối kính vươn lên trên đường chân trời ven sông." width="800" height="600" loading="lazy">
+              <span class="view-indicator" aria-hidden="true">↗</span>
+              <span class="image-number" aria-hidden="true">04</span>
+            </a>
+            <div class="photo-caption">
+              <div><p>Hiện đại / TP. Hồ Chí Minh</p><h3>Tháp bên sông</h3></div>
+              <a class="download-link" href="assets/thap-ben-song.svg" download="thap-ben-song.svg" aria-label="Tải minh họa Tháp bên sông">↓</a>
+            </div>
+          </article>
+          <article class="photo-card category-modern" data-region="central">
+            <a class="photo-preview" href="#photo-5" aria-label="Xem chi tiết Bảo tàng ánh sáng">
+              <img src="assets/bao-tang-anh-sang.svg" alt="Những khối bê tông xếp lớp và khoảng sáng hình học." width="800" height="600" loading="lazy">
+              <span class="view-indicator" aria-hidden="true">↗</span>
+              <span class="image-number" aria-hidden="true">05</span>
+            </a>
+            <div class="photo-caption">
+              <div><p>Hiện đại / Đà Nẵng</p><h3>Bảo tàng ánh sáng</h3></div>
+              <a class="download-link" href="assets/bao-tang-anh-sang.svg" download="bao-tang-anh-sang.svg" aria-label="Tải minh họa Bảo tàng ánh sáng">↓</a>
+            </div>
+          </article>
+          <article class="photo-card category-modern" data-region="central">
+            <a class="photo-preview" href="#photo-6" aria-label="Xem chi tiết Thư viện mở">
+              <img src="assets/thu-vien-mo.svg" alt="Hệ lam đứng tạo bóng đổ trên một không gian đọc mở." width="800" height="600" loading="lazy">
+              <span class="view-indicator" aria-hidden="true">↗</span>
+              <span class="image-number" aria-hidden="true">06</span>
+            </a>
+            <div class="photo-caption">
+              <div><p>Hiện đại / Huế</p><h3>Thư viện mở</h3></div>
+              <a class="download-link" href="assets/thu-vien-mo.svg" download="thu-vien-mo.svg" aria-label="Tải minh họa Thư viện mở">↓</a>
+            </div>
+          </article>
+          <article class="photo-card category-bridge" data-region="central">
+            <a class="photo-preview" href="#photo-7" aria-label="Xem chi tiết Cầu vòm mùa thu">
+              <img src="assets/cau-vom-mua-thu.svg" alt="Ba nhịp vòm soi xuống mặt nước xanh lặng." width="800" height="600" loading="lazy">
+              <span class="view-indicator" aria-hidden="true">↗</span>
+              <span class="image-number" aria-hidden="true">07</span>
+            </a>
+            <div class="photo-caption">
+              <div><p>Cầu &amp; đường / Huế</p><h3>Cầu vòm mùa thu</h3></div>
+              <a class="download-link" href="assets/cau-vom-mua-thu.svg" download="cau-vom-mua-thu.svg" aria-label="Tải minh họa Cầu vòm mùa thu">↓</a>
+            </div>
+          </article>
+          <article class="photo-card category-bridge" data-region="central">
+            <a class="photo-preview" href="#photo-8" aria-label="Xem chi tiết Đường ven biển">
+              <img src="assets/duong-ven-bien.svg" alt="Dải đường cong ôm bờ cát và mặt biển xanh sâu." width="800" height="600" loading="lazy">
+              <span class="view-indicator" aria-hidden="true">↗</span>
+              <span class="image-number" aria-hidden="true">08</span>
+            </a>
+            <div class="photo-caption">
+              <div><p>Cầu &amp; đường / Ninh Thuận</p><h3>Đường ven biển</h3></div>
+              <a class="download-link" href="assets/duong-ven-bien.svg" download="duong-ven-bien.svg" aria-label="Tải minh họa Đường ven biển">↓</a>
+            </div>
+          </article>
+          <article class="photo-card category-bridge" data-region="central">
+            <a class="photo-preview" href="#photo-9" aria-label="Xem chi tiết Cầu dây lúc bình minh">
+              <img src="assets/cau-day-luc-binh-minh.svg" alt="Dây cầu mở thành những đường chéo giữa nền trời hồng." width="800" height="600" loading="lazy">
+              <span class="view-indicator" aria-hidden="true">↗</span>
+              <span class="image-number" aria-hidden="true">09</span>
+            </a>
+            <div class="photo-caption">
+              <div><p>Cầu &amp; đường / Đà Nẵng</p><h3>Cầu dây lúc bình minh</h3></div>
+              <a class="download-link" href="assets/cau-day-luc-binh-minh.svg" download="cau-day-luc-binh-minh.svg" aria-label="Tải minh họa Cầu dây lúc bình minh">↓</a>
+            </div>
+          </article>
+          <article class="photo-card category-heritage" data-region="central">
+            <a class="photo-preview" href="#photo-10" aria-label="Xem chi tiết Cổng thành xưa">
+              <img src="assets/cong-thanh-xua.svg" alt="Cổng gạch, mái cong và những lớp màu thời gian." width="800" height="600" loading="lazy">
+              <span class="view-indicator" aria-hidden="true">↗</span>
+              <span class="image-number" aria-hidden="true">10</span>
+            </a>
+            <div class="photo-caption">
+              <div><p>Di sản / Huế</p><h3>Cổng thành xưa</h3></div>
+              <a class="download-link" href="assets/cong-thanh-xua.svg" download="cong-thanh-xua.svg" aria-label="Tải minh họa Cổng thành xưa">↓</a>
+            </div>
+          </article>
+          <article class="photo-card category-heritage" data-region="central">
+            <a class="photo-preview" href="#photo-11" aria-label="Xem chi tiết Tháp gạch Chăm">
+              <img src="assets/thap-gach-cham.svg" alt="Từng tầng gạch đỏ vươn lên giữa nền xanh của cỏ cây." width="800" height="600" loading="lazy">
+              <span class="view-indicator" aria-hidden="true">↗</span>
+              <span class="image-number" aria-hidden="true">11</span>
+            </a>
+            <div class="photo-caption">
+              <div><p>Di sản / Quảng Nam</p><h3>Tháp gạch Chăm</h3></div>
+              <a class="download-link" href="assets/thap-gach-cham.svg" download="thap-gach-cham.svg" aria-label="Tải minh họa Tháp gạch Chăm">↓</a>
+            </div>
+          </article>
+          <article class="photo-card category-heritage" data-region="north">
+            <a class="photo-preview" href="#photo-12" aria-label="Xem chi tiết Sân chùa sớm">
+              <img src="assets/san-chua-som.svg" alt="Một khoảng sân rộng dẫn vào mái chùa giữa núi xa." width="800" height="600" loading="lazy">
+              <span class="view-indicator" aria-hidden="true">↗</span>
+              <span class="image-number" aria-hidden="true">12</span>
+            </a>
+            <div class="photo-caption">
+              <div><p>Di sản / Ninh Bình</p><h3>Sân chùa sớm</h3></div>
+              <a class="download-link" href="assets/san-chua-som.svg" download="san-chua-som.svg" aria-label="Tải minh họa Sân chùa sớm">↓</a>
+            </div>
+          </article>
+        </div>
+        <div class="empty-state" role="status">
+          <strong>Chưa có hình phù hợp.</strong>
+          <p>Thử chọn “Tất cả” ở chủ đề hoặc “Tất cả vùng” để mở rộng kết quả.</p>
+        </div>
+      </div>
+    </section>
+    <section class="collections-section" id="collections" aria-labelledby="collections-title">
+      <div class="section-head"><div><span class="overline">BỐN CÁCH NHÌN</span><h2 id="collections-title">Mỗi nơi, một câu chuyện.</h2></div><p>Khám phá theo từng chủ đề.</p></div>
+      <div class="collection-grid">
+        <article class="collection-tile">
+          <img src="assets/hien-nha-hoi-an.svg" alt="" width="800" height="600" loading="lazy">
+          <div><span class="overline">01 / 03 HÌNH</span><h3>Kiến trúc cổ</h3>
+          <a href="#filter-old" class="collection-link">Đến bộ lọc kiến trúc cổ ↗</a></div>
+        </article>
+        <article class="collection-tile">
+          <img src="assets/thap-ben-song.svg" alt="" width="800" height="600" loading="lazy">
+          <div><span class="overline">02 / 03 HÌNH</span><h3>Hiện đại</h3>
+          <a href="#filter-modern" class="collection-link">Đến bộ lọc hiện đại ↗</a></div>
+        </article>
+        <article class="collection-tile">
+          <img src="assets/cau-vom-mua-thu.svg" alt="" width="800" height="600" loading="lazy">
+          <div><span class="overline">03 / 03 HÌNH</span><h3>Cầu &amp; đường</h3>
+          <a href="#filter-bridge" class="collection-link">Đến bộ lọc cầu &amp; đường ↗</a></div>
+        </article>
+        <article class="collection-tile">
+          <img src="assets/cong-thanh-xua.svg" alt="" width="800" height="600" loading="lazy">
+          <div><span class="overline">04 / 03 HÌNH</span><h3>Di sản</h3>
+          <a href="#filter-heritage" class="collection-link">Đến bộ lọc di sản ↗</a></div>
+        </article>
+      </div>
+      <p class="section-note">Liên kết đưa tới bộ lọc; chọn nhãn chủ đề để lọc hình.</p>
+    </section>
+    <section class="form-section" id="add-photo" aria-labelledby="form-title">
+      <aside class="form-aside">
+        <span class="overline">GÓC GHI CHÉP / 01</span>
+        <h2 id="form-title">Một nơi chốn.<br>Một lời kể.</h2>
+        <p>Thử điền thông tin về một hình kiến trúc bạn yêu thích.</p>
+        <p class="notice">Biểu mẫu minh họa: không tải tệp lên, không lưu dữ liệu và không thay đổi 12 hình trong thư viện.</p>
+        <img src="assets/cong-thanh-xua.svg" alt="Minh họa cổng thành gạch với mái cong và lối đi bằng đá" width="800" height="600" loading="lazy">
+      </aside>
+      <form class="photo-form" action="form-result.html" method="get">
+        <div class="field file-box">
+          <label for="photo-file">01 / Chọn tệp ảnh *</label>
+          <input type="file" id="photo-file" name="photo" accept="image/*" required aria-describedby="file-note">
+          <small id="file-note">Chỉ chọn tệp để thực hành; nội dung tệp không được gửi hoặc lưu.</small>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="photo-title">Tên hình *</label><input id="photo-title" name="title" type="text" minlength="2" maxlength="80" placeholder="Ví dụ: Hiên nhà trong nắng" required></div>
+          <div class="field"><label for="photo-category">Chủ đề *</label><select id="photo-category" name="category" required><option value="" selected disabled>Chọn chủ đề</option><option value="old">Kiến trúc cổ</option><option value="modern">Hiện đại</option><option value="bridge">Cầu &amp; đường</option><option value="heritage">Di sản</option></select></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="photo-date">Ngày ghi lại *</label><input id="photo-date" name="date" type="date" required></div>
+          <div class="field"><label for="photo-author">Người ghi lại *</label><input id="photo-author" name="author" type="text" minlength="2" maxlength="60" placeholder="Tên của bạn" required></div>
+        </div>
+        <div class="field"><label for="photo-description">Câu chuyện nơi chốn *</label><textarea id="photo-description" name="description" rows="4" minlength="10" maxlength="500" placeholder="Một chi tiết kiến trúc khiến bạn dừng lại…" required></textarea></div>
+        <fieldset class="privacy-field">
+          <legend>Phạm vi chia sẻ (lựa chọn minh họa)</legend>
+          <label for="visibility-private"><input id="visibility-private" type="radio" name="visibility" value="private" checked> Cá nhân</label>
+          <label for="visibility-public"><input id="visibility-public" type="radio" name="visibility" value="public"> Công khai</label>
+        </fieldset>
+        <div class="form-actions"><button type="reset" class="btn btn-secondary">Điền lại</button><button type="submit" class="btn btn-primary">Gửi biểu mẫu ↗</button></div>
+      </form>
+    </section>
+  </main>
+  <footer class="footer"><a class="footer-brand" href="index.html">Travel memory /</a><p>Sổ hình kiến trúc & du lịch · 12 SVG tự vẽ · Dữ liệu mẫu tĩnh</p><a href="#gallery">Về thư viện ↑</a></footer>
+</div>
+<!-- Giữ mẫu #photo-N + :target; cửa sổ được chuyển thành ảnh / ghi chú hai cột. -->
+<section class="modal" id="photo-1" aria-labelledby="photo-title-1">
+  <a class="modal-shade" href="#gallery" aria-label="Đóng chi tiết Hiên nhà Hội An"></a>
+  <div class="modal-window">
+    <a class="modal-close" href="#gallery" aria-label="Đóng chi tiết">×</a>
+    <img src="assets/hien-nha-hoi-an.svg" alt="Mái ngói đất nung, tường vàng và khoảng hiên yên tĩnh." width="800" height="600">
+    <div class="modal-meta">
+      <span class="overline">SỔ HÌNH / 01</span><h2 id="photo-title-1">Hiên nhà Hội An</h2>
+      <p>Mái ngói đất nung, tường vàng và khoảng hiên yên tĩnh.</p>
+      <dl><div><dt>Chủ đề</dt><dd>Kiến trúc cổ</dd></div><div><dt>Nơi chốn</dt><dd>Hội An</dd></div><div><dt>Vùng miền</dt><dd>Miền Trung &amp; Tây Nguyên</dd></div><div><dt>Ngày minh họa</dt><dd><time datetime="2026-10-03">03/10/2026</time></dd></div><div><dt>Chất liệu</dt><dd>SVG tự vẽ · 800 × 600</dd></div></dl>
+      <p class="section-note">Hình minh họa lấy cảm hứng từ nơi chốn, không phải ảnh chụp công trình thực tế.</p>
+      <a class="btn btn-primary" href="assets/hien-nha-hoi-an.svg" download="hien-nha-hoi-an.svg">Tải SVG ↓</a>
+    </div>
+  </div>
+</section>
+<section class="modal" id="photo-2" aria-labelledby="photo-title-2">
+  <a class="modal-shade" href="#gallery" aria-label="Đóng chi tiết Nhà gỗ trên đồi"></a>
+  <div class="modal-window">
+    <a class="modal-close" href="#gallery" aria-label="Đóng chi tiết">×</a>
+    <img src="assets/nha-go-da-lat.svg" alt="Nếp nhà gỗ nép giữa những tán thông trên triền dốc." width="800" height="600">
+    <div class="modal-meta">
+      <span class="overline">SỔ HÌNH / 02</span><h2 id="photo-title-2">Nhà gỗ trên đồi</h2>
+      <p>Nếp nhà gỗ nép giữa những tán thông trên triền dốc.</p>
+      <dl><div><dt>Chủ đề</dt><dd>Kiến trúc cổ</dd></div><div><dt>Nơi chốn</dt><dd>Đà Lạt</dd></div><div><dt>Vùng miền</dt><dd>Miền Trung &amp; Tây Nguyên</dd></div><div><dt>Ngày minh họa</dt><dd><time datetime="2026-10-06">06/10/2026</time></dd></div><div><dt>Chất liệu</dt><dd>SVG tự vẽ · 800 × 600</dd></div></dl>
+      <p class="section-note">Hình minh họa lấy cảm hứng từ nơi chốn, không phải ảnh chụp công trình thực tế.</p>
+      <a class="btn btn-primary" href="assets/nha-go-da-lat.svg" download="nha-go-da-lat.svg">Tải SVG ↓</a>
+    </div>
+  </div>
+</section>
+<section class="modal" id="photo-3" aria-labelledby="photo-title-3">
+  <a class="modal-shade" href="#gallery" aria-label="Đóng chi tiết Ô cửa phố cũ"></a>
+  <div class="modal-window">
+    <a class="modal-close" href="#gallery" aria-label="Đóng chi tiết">×</a>
+    <img src="assets/o-cua-ha-noi.svg" alt="Nhịp cửa vòm và ban công xanh của một góc phố cũ." width="800" height="600">
+    <div class="modal-meta">
+      <span class="overline">SỔ HÌNH / 03</span><h2 id="photo-title-3">Ô cửa phố cũ</h2>
+      <p>Nhịp cửa vòm và ban công xanh của một góc phố cũ.</p>
+      <dl><div><dt>Chủ đề</dt><dd>Kiến trúc cổ</dd></div><div><dt>Nơi chốn</dt><dd>Hà Nội</dd></div><div><dt>Vùng miền</dt><dd>Miền Bắc</dd></div><div><dt>Ngày minh họa</dt><dd><time datetime="2026-10-09">09/10/2026</time></dd></div><div><dt>Chất liệu</dt><dd>SVG tự vẽ · 800 × 600</dd></div></dl>
+      <p class="section-note">Hình minh họa lấy cảm hứng từ nơi chốn, không phải ảnh chụp công trình thực tế.</p>
+      <a class="btn btn-primary" href="assets/o-cua-ha-noi.svg" download="o-cua-ha-noi.svg">Tải SVG ↓</a>
+    </div>
+  </div>
+</section>
+<section class="modal" id="photo-4" aria-labelledby="photo-title-4">
+  <a class="modal-shade" href="#gallery" aria-label="Đóng chi tiết Tháp bên sông"></a>
+  <div class="modal-window">
+    <a class="modal-close" href="#gallery" aria-label="Đóng chi tiết">×</a>
+    <img src="assets/thap-ben-song.svg" alt="Các khối kính vươn lên trên đường chân trời ven sông." width="800" height="600">
+    <div class="modal-meta">
+      <span class="overline">SỔ HÌNH / 04</span><h2 id="photo-title-4">Tháp bên sông</h2>
+      <p>Các khối kính vươn lên trên đường chân trời ven sông.</p>
+      <dl><div><dt>Chủ đề</dt><dd>Hiện đại</dd></div><div><dt>Nơi chốn</dt><dd>TP. Hồ Chí Minh</dd></div><div><dt>Vùng miền</dt><dd>Miền Nam</dd></div><div><dt>Ngày minh họa</dt><dd><time datetime="2026-10-12">12/10/2026</time></dd></div><div><dt>Chất liệu</dt><dd>SVG tự vẽ · 800 × 600</dd></div></dl>
+      <p class="section-note">Hình minh họa lấy cảm hứng từ nơi chốn, không phải ảnh chụp công trình thực tế.</p>
+      <a class="btn btn-primary" href="assets/thap-ben-song.svg" download="thap-ben-song.svg">Tải SVG ↓</a>
+    </div>
+  </div>
+</section>
+<section class="modal" id="photo-5" aria-labelledby="photo-title-5">
+  <a class="modal-shade" href="#gallery" aria-label="Đóng chi tiết Bảo tàng ánh sáng"></a>
+  <div class="modal-window">
+    <a class="modal-close" href="#gallery" aria-label="Đóng chi tiết">×</a>
+    <img src="assets/bao-tang-anh-sang.svg" alt="Những khối bê tông xếp lớp và khoảng sáng hình học." width="800" height="600">
+    <div class="modal-meta">
+      <span class="overline">SỔ HÌNH / 05</span><h2 id="photo-title-5">Bảo tàng ánh sáng</h2>
+      <p>Những khối bê tông xếp lớp và khoảng sáng hình học.</p>
+      <dl><div><dt>Chủ đề</dt><dd>Hiện đại</dd></div><div><dt>Nơi chốn</dt><dd>Đà Nẵng</dd></div><div><dt>Vùng miền</dt><dd>Miền Trung &amp; Tây Nguyên</dd></div><div><dt>Ngày minh họa</dt><dd><time datetime="2026-10-14">14/10/2026</time></dd></div><div><dt>Chất liệu</dt><dd>SVG tự vẽ · 800 × 600</dd></div></dl>
+      <p class="section-note">Hình minh họa lấy cảm hứng từ nơi chốn, không phải ảnh chụp công trình thực tế.</p>
+      <a class="btn btn-primary" href="assets/bao-tang-anh-sang.svg" download="bao-tang-anh-sang.svg">Tải SVG ↓</a>
+    </div>
+  </div>
+</section>
+<section class="modal" id="photo-6" aria-labelledby="photo-title-6">
+  <a class="modal-shade" href="#gallery" aria-label="Đóng chi tiết Thư viện mở"></a>
+  <div class="modal-window">
+    <a class="modal-close" href="#gallery" aria-label="Đóng chi tiết">×</a>
+    <img src="assets/thu-vien-mo.svg" alt="Hệ lam đứng tạo bóng đổ trên một không gian đọc mở." width="800" height="600">
+    <div class="modal-meta">
+      <span class="overline">SỔ HÌNH / 06</span><h2 id="photo-title-6">Thư viện mở</h2>
+      <p>Hệ lam đứng tạo bóng đổ trên một không gian đọc mở.</p>
+      <dl><div><dt>Chủ đề</dt><dd>Hiện đại</dd></div><div><dt>Nơi chốn</dt><dd>Huế</dd></div><div><dt>Vùng miền</dt><dd>Miền Trung &amp; Tây Nguyên</dd></div><div><dt>Ngày minh họa</dt><dd><time datetime="2026-10-17">17/10/2026</time></dd></div><div><dt>Chất liệu</dt><dd>SVG tự vẽ · 800 × 600</dd></div></dl>
+      <p class="section-note">Hình minh họa lấy cảm hứng từ nơi chốn, không phải ảnh chụp công trình thực tế.</p>
+      <a class="btn btn-primary" href="assets/thu-vien-mo.svg" download="thu-vien-mo.svg">Tải SVG ↓</a>
+    </div>
+  </div>
+</section>
+<section class="modal" id="photo-7" aria-labelledby="photo-title-7">
+  <a class="modal-shade" href="#gallery" aria-label="Đóng chi tiết Cầu vòm mùa thu"></a>
+  <div class="modal-window">
+    <a class="modal-close" href="#gallery" aria-label="Đóng chi tiết">×</a>
+    <img src="assets/cau-vom-mua-thu.svg" alt="Ba nhịp vòm soi xuống mặt nước xanh lặng." width="800" height="600">
+    <div class="modal-meta">
+      <span class="overline">SỔ HÌNH / 07</span><h2 id="photo-title-7">Cầu vòm mùa thu</h2>
+      <p>Ba nhịp vòm soi xuống mặt nước xanh lặng.</p>
+      <dl><div><dt>Chủ đề</dt><dd>Cầu &amp; đường</dd></div><div><dt>Nơi chốn</dt><dd>Huế</dd></div><div><dt>Vùng miền</dt><dd>Miền Trung &amp; Tây Nguyên</dd></div><div><dt>Ngày minh họa</dt><dd><time datetime="2026-10-20">20/10/2026</time></dd></div><div><dt>Chất liệu</dt><dd>SVG tự vẽ · 800 × 600</dd></div></dl>
+      <p class="section-note">Hình minh họa lấy cảm hứng từ nơi chốn, không phải ảnh chụp công trình thực tế.</p>
+      <a class="btn btn-primary" href="assets/cau-vom-mua-thu.svg" download="cau-vom-mua-thu.svg">Tải SVG ↓</a>
+    </div>
+  </div>
+</section>
+<section class="modal" id="photo-8" aria-labelledby="photo-title-8">
+  <a class="modal-shade" href="#gallery" aria-label="Đóng chi tiết Đường ven biển"></a>
+  <div class="modal-window">
+    <a class="modal-close" href="#gallery" aria-label="Đóng chi tiết">×</a>
+    <img src="assets/duong-ven-bien.svg" alt="Dải đường cong ôm bờ cát và mặt biển xanh sâu." width="800" height="600">
+    <div class="modal-meta">
+      <span class="overline">SỔ HÌNH / 08</span><h2 id="photo-title-8">Đường ven biển</h2>
+      <p>Dải đường cong ôm bờ cát và mặt biển xanh sâu.</p>
+      <dl><div><dt>Chủ đề</dt><dd>Cầu &amp; đường</dd></div><div><dt>Nơi chốn</dt><dd>Ninh Thuận</dd></div><div><dt>Vùng miền</dt><dd>Miền Trung &amp; Tây Nguyên</dd></div><div><dt>Ngày minh họa</dt><dd><time datetime="2026-10-22">22/10/2026</time></dd></div><div><dt>Chất liệu</dt><dd>SVG tự vẽ · 800 × 600</dd></div></dl>
+      <p class="section-note">Hình minh họa lấy cảm hứng từ nơi chốn, không phải ảnh chụp công trình thực tế.</p>
+      <a class="btn btn-primary" href="assets/duong-ven-bien.svg" download="duong-ven-bien.svg">Tải SVG ↓</a>
+    </div>
+  </div>
+</section>
+<section class="modal" id="photo-9" aria-labelledby="photo-title-9">
+  <a class="modal-shade" href="#gallery" aria-label="Đóng chi tiết Cầu dây lúc bình minh"></a>
+  <div class="modal-window">
+    <a class="modal-close" href="#gallery" aria-label="Đóng chi tiết">×</a>
+    <img src="assets/cau-day-luc-binh-minh.svg" alt="Dây cầu mở thành những đường chéo giữa nền trời hồng." width="800" height="600">
+    <div class="modal-meta">
+      <span class="overline">SỔ HÌNH / 09</span><h2 id="photo-title-9">Cầu dây lúc bình minh</h2>
+      <p>Dây cầu mở thành những đường chéo giữa nền trời hồng.</p>
+      <dl><div><dt>Chủ đề</dt><dd>Cầu &amp; đường</dd></div><div><dt>Nơi chốn</dt><dd>Đà Nẵng</dd></div><div><dt>Vùng miền</dt><dd>Miền Trung &amp; Tây Nguyên</dd></div><div><dt>Ngày minh họa</dt><dd><time datetime="2026-10-24">24/10/2026</time></dd></div><div><dt>Chất liệu</dt><dd>SVG tự vẽ · 800 × 600</dd></div></dl>
+      <p class="section-note">Hình minh họa lấy cảm hứng từ nơi chốn, không phải ảnh chụp công trình thực tế.</p>
+      <a class="btn btn-primary" href="assets/cau-day-luc-binh-minh.svg" download="cau-day-luc-binh-minh.svg">Tải SVG ↓</a>
+    </div>
+  </div>
+</section>
+<section class="modal" id="photo-10" aria-labelledby="photo-title-10">
+  <a class="modal-shade" href="#gallery" aria-label="Đóng chi tiết Cổng thành xưa"></a>
+  <div class="modal-window">
+    <a class="modal-close" href="#gallery" aria-label="Đóng chi tiết">×</a>
+    <img src="assets/cong-thanh-xua.svg" alt="Cổng gạch, mái cong và những lớp màu thời gian." width="800" height="600">
+    <div class="modal-meta">
+      <span class="overline">SỔ HÌNH / 10</span><h2 id="photo-title-10">Cổng thành xưa</h2>
+      <p>Cổng gạch, mái cong và những lớp màu thời gian.</p>
+      <dl><div><dt>Chủ đề</dt><dd>Di sản</dd></div><div><dt>Nơi chốn</dt><dd>Huế</dd></div><div><dt>Vùng miền</dt><dd>Miền Trung &amp; Tây Nguyên</dd></div><div><dt>Ngày minh họa</dt><dd><time datetime="2026-10-27">27/10/2026</time></dd></div><div><dt>Chất liệu</dt><dd>SVG tự vẽ · 800 × 600</dd></div></dl>
+      <p class="section-note">Hình minh họa lấy cảm hứng từ nơi chốn, không phải ảnh chụp công trình thực tế.</p>
+      <a class="btn btn-primary" href="assets/cong-thanh-xua.svg" download="cong-thanh-xua.svg">Tải SVG ↓</a>
+    </div>
+  </div>
+</section>
+<section class="modal" id="photo-11" aria-labelledby="photo-title-11">
+  <a class="modal-shade" href="#gallery" aria-label="Đóng chi tiết Tháp gạch Chăm"></a>
+  <div class="modal-window">
+    <a class="modal-close" href="#gallery" aria-label="Đóng chi tiết">×</a>
+    <img src="assets/thap-gach-cham.svg" alt="Từng tầng gạch đỏ vươn lên giữa nền xanh của cỏ cây." width="800" height="600">
+    <div class="modal-meta">
+      <span class="overline">SỔ HÌNH / 11</span><h2 id="photo-title-11">Tháp gạch Chăm</h2>
+      <p>Từng tầng gạch đỏ vươn lên giữa nền xanh của cỏ cây.</p>
+      <dl><div><dt>Chủ đề</dt><dd>Di sản</dd></div><div><dt>Nơi chốn</dt><dd>Quảng Nam</dd></div><div><dt>Vùng miền</dt><dd>Miền Trung &amp; Tây Nguyên</dd></div><div><dt>Ngày minh họa</dt><dd><time datetime="2026-10-29">29/10/2026</time></dd></div><div><dt>Chất liệu</dt><dd>SVG tự vẽ · 800 × 600</dd></div></dl>
+      <p class="section-note">Hình minh họa lấy cảm hứng từ nơi chốn, không phải ảnh chụp công trình thực tế.</p>
+      <a class="btn btn-primary" href="assets/thap-gach-cham.svg" download="thap-gach-cham.svg">Tải SVG ↓</a>
+    </div>
+  </div>
+</section>
+<section class="modal" id="photo-12" aria-labelledby="photo-title-12">
+  <a class="modal-shade" href="#gallery" aria-label="Đóng chi tiết Sân chùa sớm"></a>
+  <div class="modal-window">
+    <a class="modal-close" href="#gallery" aria-label="Đóng chi tiết">×</a>
+    <img src="assets/san-chua-som.svg" alt="Một khoảng sân rộng dẫn vào mái chùa giữa núi xa." width="800" height="600">
+    <div class="modal-meta">
+      <span class="overline">SỔ HÌNH / 12</span><h2 id="photo-title-12">Sân chùa sớm</h2>
+      <p>Một khoảng sân rộng dẫn vào mái chùa giữa núi xa.</p>
+      <dl><div><dt>Chủ đề</dt><dd>Di sản</dd></div><div><dt>Nơi chốn</dt><dd>Ninh Bình</dd></div><div><dt>Vùng miền</dt><dd>Miền Bắc</dd></div><div><dt>Ngày minh họa</dt><dd><time datetime="2026-11-01">01/11/2026</time></dd></div><div><dt>Chất liệu</dt><dd>SVG tự vẽ · 800 × 600</dd></div></dl>
+      <p class="section-note">Hình minh họa lấy cảm hứng từ nơi chốn, không phải ảnh chụp công trình thực tế.</p>
+      <a class="btn btn-primary" href="assets/san-chua-som.svg" download="san-chua-som.svg">Tải SVG ↓</a>
+    </div>
+  </div>
+</section>
+</body>
+</html>

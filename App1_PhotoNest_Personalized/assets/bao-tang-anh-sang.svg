@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Bảo tàng ánh sáng</title>
+  <desc id="desc">Minh họa kiến trúc tự vẽ: Những khối bê tông xếp lớp và khoảng sáng hình học.</desc>
+  <rect width="800" height="600" fill="#dfc6b7"/>
+  <circle cx="640" cy="122" r="53" fill="#f8e4b7"/>
+  <path d="M0 420Q200 375 400 423T800 402V600H0" fill="#9c6c5d" opacity=".18"/>
+  <path d="M80 475 240 370H690L780 475Z" fill="#ba9985"/><path d="M125 288H675V435H125Z" fill="#b8866e"/><path d="M91 270 318 166 709 268 479 366Z" fill="#eee0c6"/><path d="M91 270V323L479 418V366Z" fill="#cfaf94"/><path d="M479 366 709 268V322L479 418Z" fill="#966d5c"/><path d="M207 328V424M279 346V425M351 364V426M423 381V427" stroke="#805c51" stroke-width="12"/><path d="M302 166 389 189 584 155 496 131Z" fill="#8d7067"/><path d="M0 506H800V600H0Z" fill="#b4ad98"/>
+  <path d="M25 25H775V575H25Z" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="2"/>
+</svg>

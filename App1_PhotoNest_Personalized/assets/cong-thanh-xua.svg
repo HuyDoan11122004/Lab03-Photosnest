@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Cổng thành xưa</title>
+  <desc id="desc">Minh họa kiến trúc tự vẽ: Cổng gạch, mái cong và những lớp màu thời gian.</desc>
+  <rect width="800" height="600" fill="#c7c0a2"/>
+  <circle cx="640" cy="122" r="53" fill="#f8e4b7"/>
+  <path d="M0 420Q200 375 400 423T800 402V600H0" fill="#985c47" opacity=".18"/>
+  <path d="M100 334H700V485H100Z" fill="#ae7c5c"/><path d="M207 286H593V340H207Z" fill="#c39b70"/><path d="M170 289 267 223H535L630 289Z" fill="#766c51"/><path d="M225 216 312 164H488L577 216Z" fill="#71674f"/><path d="M256 216H550V244H256Z" fill="#b28a5d"/><path d="M331 485V405A69 69 0 0 1 469 405V485Z" fill="#544e41"/><path d="M120 367H300M500 367H680M115 405H290M510 405H685M110 445H290M510 445H690" stroke="#cb9c77" stroke-width="5"/><path d="M280 600 330 485H470L530 600" fill="#cebc98"/>
+  <path d="M25 25H775V575H25Z" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="2"/>
+</svg>

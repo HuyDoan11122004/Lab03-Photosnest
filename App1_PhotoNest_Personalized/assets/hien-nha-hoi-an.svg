@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Hiên nhà Hội An</title>
+  <desc id="desc">Minh họa kiến trúc tự vẽ: Mái ngói đất nung, tường vàng và khoảng hiên yên tĩnh.</desc>
+  <rect width="800" height="600" fill="#e9bf79"/>
+  <circle cx="640" cy="122" r="53" fill="#f8e4b7"/>
+  <path d="M0 420Q200 375 400 423T800 402V600H0" fill="#b66043" opacity=".18"/>
+  <path d="M0 450 800 400V600H0" fill="#d9bf91"/><path d="M110 240H690V465H110Z" fill="#e8b95d"/><path d="M70 245 185 138H615L735 245Z" fill="#9f4e39"/><path d="M96 225H709M120 204H687M143 183H662M166 162H639" stroke="#dc9270" stroke-width="6"/><path d="M235 280H345V465H235Z" fill="#6e6451"/><path d="M420 282H560V390H420Z" fill="#636e59"/><path d="M490 282V390M420 336H560" stroke="#e8b95d" stroke-width="10"/><path d="M140 252V472M650 252V472" stroke="#754c3b" stroke-width="13"/><path d="M110 476H690M94 494H704" stroke="#ae8862" stroke-width="12"/><circle cx="628" cy="303" r="25" fill="#c55b3c"/><path d="M628 269V252M628 328V346" stroke="#764730" stroke-width="4"/><path d="M30 600 185 450H216L100 600" fill="#b99f78"/>
+  <path d="M25 25H775V575H25Z" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="2"/>
+</svg>

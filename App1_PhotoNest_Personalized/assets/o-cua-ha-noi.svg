@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Ô cửa phố cũ</title>
+  <desc id="desc">Minh họa kiến trúc tự vẽ: Nhịp cửa vòm và ban công xanh của một góc phố cũ.</desc>
+  <rect width="800" height="600" fill="#d4ba9b"/>
+  <circle cx="640" cy="122" r="53" fill="#f8e4b7"/>
+  <path d="M0 420Q200 375 400 423T800 402V600H0" fill="#596c60" opacity=".18"/>
+  <path d="M78 140H720V505H78Z" fill="#d4b090"/><path d="M63 151H735M63 300H735M63 484H735" stroke="#b89373" stroke-width="18"/><path d="M140 282V222A42 42 0 0 1 224 222V282Z" fill="#536c61"/><path d="M140 435V365A42 42 0 0 1 224 365V435Z" fill="#435e56"/><path d="M130 402H234M130 429H234" stroke="#7c7764" stroke-width="6"/><path d="M355 282V222A42 42 0 0 1 439 222V282Z" fill="#536c61"/><path d="M355 435V365A42 42 0 0 1 439 365V435Z" fill="#435e56"/><path d="M345 402H449M345 429H449" stroke="#7c7764" stroke-width="6"/><path d="M570 282V222A42 42 0 0 1 654 222V282Z" fill="#536c61"/><path d="M570 435V365A42 42 0 0 1 654 365V435Z" fill="#435e56"/><path d="M560 402H664M560 429H664" stroke="#7c7764" stroke-width="6"/><path d="M0 516H800V600H0Z" fill="#9c9b8a"/><path d="M130 548H700" stroke="#d4ba9b" stroke-width="4"/>
+  <path d="M25 25H775V575H25Z" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="2"/>
+</svg>

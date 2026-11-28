@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Đường ven biển</title>
+  <desc id="desc">Minh họa kiến trúc tự vẽ: Dải đường cong ôm bờ cát và mặt biển xanh sâu.</desc>
+  <rect width="800" height="600" fill="#acc7c4"/>
+  <circle cx="640" cy="122" r="53" fill="#f8e4b7"/>
+  <path d="M0 420Q200 375 400 423T800 402V600H0" fill="#d2a576" opacity=".18"/>
+  <path d="M0 330Q260 271 425 400T800 410V600H0" fill="#4f919c"/><path d="M0 323Q250 288 396 421T800 477V600H0" fill="#dfc293"/><path d="M-20 390Q230 340 386 470T820 540" fill="none" stroke="#8c8e80" stroke-width="89"/><path d="M-20 390Q230 340 386 470T820 540" fill="none" stroke="#e8d7af" stroke-width="4" stroke-dasharray="22 20"/><path d="M0 222 150 130 315 265 395 307 0 340Z" fill="#8fa193"/><path d="M500 318Q650 349 800 290" fill="none" stroke="#a9cdc5" stroke-width="5"/>
+  <path d="M25 25H775V575H25Z" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="2"/>
+</svg>

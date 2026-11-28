@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="study space — bảng kế hoạch học tập HTML và CSS, chạy hoàn toàn offline.">
+  <title>study space | Từng việc nhỏ, rõ tiến độ</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#workspace">Đến bảng công việc</a>
+<!-- Semantic: header điều hướng, main nội dung, aside ghi chú và footer thông tin. -->
+<header class="site-header">
+  <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">s.</span><span>study space<small>KHÔNG GIAN HỌC TẬP</small></span></a>
+  <nav class="main-nav" aria-label="Điều hướng chính">
+    <a href="#overview">Tổng quan</a><a href="#workspace">Bảng công việc</a><a href="#task-form">Biểu mẫu</a>
+  </nav>
+  <span class="week-label">TUẦN 47 <span aria-hidden="true">/</span> 16–22.11.2026</span>
+</header>
+<main class="page-shell">
+  <section class="intro" id="overview" aria-labelledby="intro-title">
+    <div class="intro-copy">
+      <span class="eyebrow">ÍT RỐI HƠN. CÓ NHỊP HƠN.</span>
+      <h1 id="intro-title">Từng việc nhỏ,<br><span>rõ tiến độ.</span></h1>
+      <p>Dành cho sinh viên cần gom bài tập, lịch ôn và mục tiêu cá nhân vào một bảng dễ nhìn. Chọn nhóm môn, xem từng việc và tìm điểm bắt đầu cho buổi học.</p>
+      <a class="button primary" href="#workspace">Xem kế hoạch tuần <span aria-hidden="true">↓</span></a>
+    </div>
+    <aside class="weekly-note" aria-labelledby="weekly-title">
+      <div class="note-heading"><span class="eyebrow">NHỊP TUẦN NÀY</span><span class="tiny-tag">DỮ LIỆU MẪU</span></div>
+      <h2 id="weekly-title">Một bước mỗi ngày.</h2>
+      <p>Tiến độ mẫu: 3 / 9 công việc hoàn tất.</p>
+      <meter min="0" max="9" value="3" aria-label="3 trên 9 công việc hoàn tất">3 / 9</meter>
+      <div class="note-bottom"><img src="assets/study-map.svg" alt="Minh họa ba điểm học tập nối với nhau bằng một đường cong" width="180" height="90"><span>33%<small>LÀM TRÒN</small></span></div>
+    </aside>
+  </section>
+  <!-- Dashboard Grid auto-fit, số đếm khớp chín bản ghi tĩnh bên dưới. -->
+  <section class="dashboard" aria-label="Tổng quan chín công việc mẫu">
+    <article class="stat-card"><span class="stat-symbol" aria-hidden="true">▦</span><p>Tổng công việc</p><h2>09</h2><span class="stat-caption">3 nhóm môn học</span></article>
+    <article class="stat-card"><span class="stat-symbol" aria-hidden="true">○</span><p>Chưa bắt đầu</p><h2>03</h2><span class="stat-caption">Chọn một việc để bắt đầu</span></article>
+    <article class="stat-card"><span class="stat-symbol" aria-hidden="true">◐</span><p>Đang thực hiện</p><h2>03</h2><span class="stat-caption">Tập trung từng phiên nhỏ</span></article>
+    <article class="stat-card"><span class="stat-symbol" aria-hidden="true">✓</span><p>Hoàn tất</p><h2>03</h2><span class="stat-caption">Một phần ba kế hoạch</span></article>
+  </section>
+  <section class="workspace" id="workspace" aria-labelledby="workspace-title">
+    <div class="section-heading"><div><span class="eyebrow">KẾ HOẠCH / 16.11.2026</span><h2 id="workspace-title">Bảng công việc</h2></div><a class="button secondary" href="#task-form">Điền công việc mẫu <span aria-hidden="true">↗</span></a></div>
+    <p class="board-note">Lọc theo nhóm môn và chọn kiểu xem Kanban hoặc Danh sách. Chọn tên việc để xem chi tiết; các số tổng quan là dữ liệu gốc của cả 9 việc.</p>
+    <!-- Nhóm môn và kiểu xem có name riêng, cùng đứng trước .board để giữ hai trạng thái độc lập. -->
+    <div class="board-controls">
+      <input class="filter-input" type="radio" id="group-all" name="task-group" value="all" checked>
+      <input class="filter-input" type="radio" id="group-web" name="task-group" value="web">
+      <input class="filter-input" type="radio" id="group-data" name="task-group" value="data">
+      <input class="filter-input" type="radio" id="group-study" name="task-group" value="study">
+      <input class="view-input" type="radio" id="view-kanban" name="board-view" value="kanban" checked>
+      <input class="view-input" type="radio" id="view-list" name="board-view" value="list">
+      <div class="filter-tabs" role="group" aria-label="Lọc nhóm môn học">
+        <label for="group-all">Tất cả <span>09</span></label>
+        <label for="group-web">Thiết kế Web <span>03</span></label>
+        <label for="group-data">Cơ sở dữ liệu <span>03</span></label>
+        <label for="group-study">Kỹ năng học <span>03</span></label>
+      </div>
+      <div class="view-switch" role="group" aria-label="Kiểu hiển thị công việc">
+        <label for="view-kanban">Kanban</label>
+        <label for="view-list">Danh sách</label>
+      </div>
+      <div class="board">
+        <section class="lane lane-todo" aria-labelledby="lane-todo-title">
+          <div class="lane-heading"><h3 id="lane-todo-title"><span class="state-dot" aria-hidden="true"></span>Chưa bắt đầu</h3><span class="lane-count">03 việc gốc</span></div>
+          <article class="task" data-group="web" data-state="todo" data-priority="high">
+            <div class="task-top"><span class="group-tag group-web">Thiết kế Web</span><span class="task-code">WEB-01</span></div>
+            <h4><a href="#task-web-01">Phác thảo wireframe <span aria-hidden="true">↗</span></a></h4>
+            <p class="task-duration">Phiên dự kiến · 45 phút</p>
+            <div class="task-bottom"><time datetime="2026-11-18">Hạn 18/11</time><span class="priority priority-high"><span aria-hidden="true">↑</span> Cao</span></div>
+          </article>
+          <article class="task" data-group="data" data-state="todo" data-priority="normal">
+            <div class="task-top"><span class="group-tag group-data">Cơ sở dữ liệu</span><span class="task-code">CSDL-01</span></div>
+            <h4><a href="#task-csdl-01">Thiết kế sơ đồ ERD <span aria-hidden="true">↗</span></a></h4>
+            <p class="task-duration">Phiên dự kiến · 60 phút</p>
+            <div class="task-bottom"><time datetime="2026-11-20">Hạn 20/11</time><span class="priority priority-normal"><span aria-hidden="true">−</span> Vừa</span></div>
+          </article>
+          <article class="task" data-group="study" data-state="todo" data-priority="normal">
+            <div class="task-top"><span class="group-tag group-study">Kỹ năng học</span><span class="task-code">HOC-01</span></div>
+            <h4><a href="#task-hoc-01">Lập kế hoạch tuần <span aria-hidden="true">↗</span></a></h4>
+            <p class="task-duration">Phiên dự kiến · 20 phút</p>
+            <div class="task-bottom"><time datetime="2026-11-17">Hạn 17/11</time><span class="priority priority-normal"><span aria-hidden="true">−</span> Vừa</span></div>
+          </article>
+        </section>
+        <section class="lane lane-doing" aria-labelledby="lane-doing-title">
+          <div class="lane-heading"><h3 id="lane-doing-title"><span class="state-dot" aria-hidden="true"></span>Đang thực hiện</h3><span class="lane-count">03 việc gốc</span></div>
+          <article class="task" data-group="web" data-state="doing" data-priority="high">
+            <div class="task-top"><span class="group-tag group-web">Thiết kế Web</span><span class="task-code">WEB-02</span></div>
+            <h4><a href="#task-web-02">Thực hành CSS Grid <span aria-hidden="true">↗</span></a></h4>
+            <p class="task-duration">Phiên dự kiến · 60 phút</p>
+            <div class="task-bottom"><time datetime="2026-11-19">Hạn 19/11</time><span class="priority priority-high"><span aria-hidden="true">↑</span> Cao</span></div>
+          </article>
+          <article class="task" data-group="data" data-state="doing" data-priority="high">
+            <div class="task-top"><span class="group-tag group-data">Cơ sở dữ liệu</span><span class="task-code">CSDL-02</span></div>
+            <h4><a href="#task-csdl-02">Chuẩn hóa lược đồ <span aria-hidden="true">↗</span></a></h4>
+            <p class="task-duration">Phiên dự kiến · 50 phút</p>
+            <div class="task-bottom"><time datetime="2026-11-21">Hạn 21/11</time><span class="priority priority-high"><span aria-hidden="true">↑</span> Cao</span></div>
+          </article>
+          <article class="task" data-group="study" data-state="doing" data-priority="normal">
+            <div class="task-top"><span class="group-tag group-study">Kỹ năng học</span><span class="task-code">HOC-02</span></div>
+            <h4><a href="#task-hoc-02">Đọc tài liệu tiếng Anh <span aria-hidden="true">↗</span></a></h4>
+            <p class="task-duration">Phiên dự kiến · 35 phút</p>
+            <div class="task-bottom"><time datetime="2026-11-18">Hạn 18/11</time><span class="priority priority-normal"><span aria-hidden="true">−</span> Vừa</span></div>
+          </article>
+        </section>
+        <section class="lane lane-done" aria-labelledby="lane-done-title">
+          <div class="lane-heading"><h3 id="lane-done-title"><span class="state-dot" aria-hidden="true"></span>Hoàn tất</h3><span class="lane-count">03 việc gốc</span></div>
+          <article class="task" data-group="web" data-state="done" data-priority="normal">
+            <div class="task-top"><span class="group-tag group-web">Thiết kế Web</span><span class="task-code">WEB-03</span></div>
+            <h4><a href="#task-web-03">Kiểm tra semantic HTML <span aria-hidden="true">↗</span></a></h4>
+            <p class="task-duration">Phiên dự kiến · 30 phút</p>
+            <div class="task-bottom"><time datetime="2026-11-16">Hạn 16/11</time><span class="priority priority-normal"><span aria-hidden="true">−</span> Vừa</span></div>
+          </article>
+          <article class="task" data-group="data" data-state="done" data-priority="low">
+            <div class="task-top"><span class="group-tag group-data">Cơ sở dữ liệu</span><span class="task-code">CSDL-03</span></div>
+            <h4><a href="#task-csdl-03">Ôn khóa chính &amp; khóa ngoại <span aria-hidden="true">↗</span></a></h4>
+            <p class="task-duration">Phiên dự kiến · 25 phút</p>
+            <div class="task-bottom"><time datetime="2026-11-15">Hạn 15/11</time><span class="priority priority-low"><span aria-hidden="true">↓</span> Thấp</span></div>
+          </article>
+          <article class="task" data-group="study" data-state="done" data-priority="low">
+            <div class="task-top"><span class="group-tag group-study">Kỹ năng học</span><span class="task-code">HOC-03</span></div>
+            <h4><a href="#task-hoc-03">Tổng kết ghi chú <span aria-hidden="true">↗</span></a></h4>
+            <p class="task-duration">Phiên dự kiến · 20 phút</p>
+            <div class="task-bottom"><time datetime="2026-11-16">Hạn 16/11</time><span class="priority priority-low"><span aria-hidden="true">↓</span> Thấp</span></div>
+          </article>
+        </section>
+      </div>
+    </div>
+    <details class="board-help">
+      <summary>Cách sử dụng bảng kế hoạch</summary>
+      <p>Chọn nhãn nhóm môn để lọc công việc. Kanban chia việc thành ba cột trạng thái; Danh sách trình bày thành từng hàng, vẫn nhóm theo trạng thái. Đổi kiểu xem giữ nguyên bộ lọc đang chọn và thông tin của cả 9 việc. Bấm tên công việc để mở chi tiết, dùng “Về bảng” để đóng; dùng Tab, phím mũi tên cho radio và Enter cho liên kết.</p>
+      <p>Đây là kế hoạch mẫu tĩnh. Trạng thái, hạn và số đếm không thay đổi khi gửi biểu mẫu.</p>
+    </details>
+  </section>
+  <section class="form-section" id="task-form" aria-labelledby="form-title">
+    <aside class="form-guide">
+      <span class="eyebrow">BẮT ĐẦU TỪ MỘT VIỆC NHỎ</span>
+      <h2 id="form-title">Thử phác thảo<br>việc tiếp theo.</h2>
+      <p>Đặt tên cụ thể, chọn nhóm môn và ước lượng thời gian. Biểu mẫu giúp bạn thực hành nhập thông tin có cấu trúc.</p>
+      <div class="callout"><strong>Biểu mẫu minh họa</strong><p>Dữ liệu không được lưu. Gửi biểu mẫu chỉ mở trang xác nhận; bảng vẫn có 9 công việc mẫu.</p></div>
+      <details class="writing-tip"><summary>Gợi ý đặt tên công việc</summary><p>Dùng một động từ và một kết quả rõ ràng, ví dụ: “Vẽ hai bố cục wireframe”. Chia việc lớn thành phiên học ngắn để dễ ước lượng.</p></details>
+    </aside>
+    <!-- Form GET dùng validation gốc của HTML; không có phần xử lý hay lưu trữ. -->
+    <form class="task-form" action="form-result.html" method="get">
+      <div class="field">
+        <label for="task-name">Tên công việc *</label>
+        <input id="task-name" name="title" type="text" minlength="5" maxlength="90"
+          placeholder="Ví dụ: Vẽ hai bố cục wireframe" required>
+      </div>
+      <div class="form-grid">
+        <div class="field">
+          <label for="task-subject">Nhóm môn học *</label>
+          <select id="task-subject" name="subject" required>
+            <option value="" disabled selected>Chọn nhóm môn</option>
+            <option value="web">Thiết kế Web</option>
+            <option value="data">Cơ sở dữ liệu</option>
+            <option value="study">Kỹ năng học</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="task-status">Trạng thái mẫu *</label>
+          <select id="task-status" name="status" required>
+            <option value="todo">Chưa bắt đầu</option>
+            <option value="doing">Đang thực hiện</option>
+            <option value="done">Hoàn tất</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-grid">
+        <div class="field">
+          <label for="task-due">Hạn dự kiến *</label>
+          <input id="task-due" name="due" type="date" required>
+        </div>
+        <div class="field">
+          <label for="task-minutes">Thời lượng (phút) *</label>
+          <input id="task-minutes" name="minutes" type="number" min="5" max="240"
+            step="5" placeholder="30" required>
+        </div>
+      </div>
+      <fieldset class="priority-options">
+        <legend>Mức ưu tiên *</legend>
+        <label for="priority-low"><input id="priority-low" type="radio" name="priority" value="low" required> Thấp</label>
+        <label for="priority-normal"><input id="priority-normal" type="radio" name="priority" value="normal" checked> Vừa</label>
+        <label for="priority-high"><input id="priority-high" type="radio" name="priority" value="high"> Cao</label>
+      </fieldset>
+      <div class="field">
+        <label for="task-description">Kết quả mong đợi *</label>
+        <textarea id="task-description" name="description" rows="4" minlength="10"
+          maxlength="600" placeholder="Khi kết thúc phiên học, mình sẽ…" required></textarea>
+      </div>
+      <div class="form-actions">
+        <button class="button secondary" type="reset">Điền lại</button>
+        <button class="button primary" type="submit">Gửi biểu mẫu <span aria-hidden="true">↗</span></button>
+      </div>
+    </form>
+  </section>
+</main>
+<footer class="site-footer"><a class="brand-word" href="index.html">study space.</a><p>Mỗi ngày, một nhịp tiến bộ. / HTML & CSS · Ngoại tuyến · Dữ liệu mẫu</p><a href="#overview">Về đầu trang ↑</a></footer>
+<!-- Chi tiết :target dạng ngăn bên phải, khác modal ảnh hai cột của App1. -->
+<section class="task-detail" id="task-web-01" aria-labelledby="detail-web-01-title">
+  <a class="detail-backdrop" href="#workspace" aria-label="Đóng chi tiết Phác thảo wireframe"></a>
+  <article class="detail-panel">
+    <div class="detail-top"><span class="eyebrow">CHI TIẾT / WEB-01</span><a class="close-link" href="#workspace">Về bảng ×</a></div>
+    <span class="group-tag group-web">Thiết kế Web</span>
+    <h2 id="detail-web-01-title">Phác thảo wireframe</h2>
+    <p>Phác thảo bố cục trang quản lý trên giấy. Xác định thanh điều hướng, khu tổng quan và vùng nội dung.</p>
+    <dl class="detail-data">
+      <div><dt>Mã công việc</dt><dd>WEB-01</dd></div>
+      <div><dt>Nhóm môn học</dt><dd>Thiết kế Web</dd></div>
+      <div><dt>Trạng thái</dt><dd>Chưa bắt đầu</dd></div>
+      <div><dt>Hạn dự kiến</dt><dd><time datetime="2026-11-18">18/11/2026</time></dd></div>
+      <div><dt>Mức ưu tiên</dt><dd>Cao</dd></div>
+      <div><dt>Thời lượng dự kiến</dt><dd>45 phút</dd></div>
+    </dl>
+    <section class="detail-steps" aria-labelledby="steps-web-01"><h3 id="steps-web-01">Kết quả mong đợi</h3><ul><li>Vẽ một bản desktop và một bản mobile.</li><li>Ghi rõ vị trí các vùng semantic.</li></ul></section>
+    <p class="detail-note">Nội dung mẫu để xem tham khảo. Thông tin và trạng thái không được cập nhật từ biểu mẫu.</p>
+    <a class="button primary" href="#workspace">Trở về bảng công việc ↗</a>
+  </article>
+</section>
+<section class="task-detail" id="task-web-02" aria-labelledby="detail-web-02-title">
+  <a class="detail-backdrop" href="#workspace" aria-label="Đóng chi tiết Thực hành CSS Grid"></a>
+  <article class="detail-panel">
+    <div class="detail-top"><span class="eyebrow">CHI TIẾT / WEB-02</span><a class="close-link" href="#workspace">Về bảng ×</a></div>
+    <span class="group-tag group-web">Thiết kế Web</span>
+    <h2 id="detail-web-02-title">Thực hành CSS Grid</h2>
+    <p>Luyện chia cột bằng minmax và auto-fit. Quan sát cách lưới thích ứng khi thay đổi kích thước màn hình.</p>
+    <dl class="detail-data">
+      <div><dt>Mã công việc</dt><dd>WEB-02</dd></div>
+      <div><dt>Nhóm môn học</dt><dd>Thiết kế Web</dd></div>
+      <div><dt>Trạng thái</dt><dd>Đang thực hiện</dd></div>
+      <div><dt>Hạn dự kiến</dt><dd><time datetime="2026-11-19">19/11/2026</time></dd></div>
+      <div><dt>Mức ưu tiên</dt><dd>Cao</dd></div>
+      <div><dt>Thời lượng dự kiến</dt><dd>60 phút</dd></div>
+    </dl>
+    <section class="detail-steps" aria-labelledby="steps-web-02"><h3 id="steps-web-02">Kết quả mong đợi</h3><ul><li>Dựng lưới thẻ bằng CSS thuần.</li><li>Kiểm tra lưới ở ba độ rộng.</li></ul></section>
+    <p class="detail-note">Nội dung mẫu để xem tham khảo. Thông tin và trạng thái không được cập nhật từ biểu mẫu.</p>
+    <a class="button primary" href="#workspace">Trở về bảng công việc ↗</a>
+  </article>
+</section>
+<section class="task-detail" id="task-web-03" aria-labelledby="detail-web-03-title">
+  <a class="detail-backdrop" href="#workspace" aria-label="Đóng chi tiết Kiểm tra semantic HTML"></a>
+  <article class="detail-panel">
+    <div class="detail-top"><span class="eyebrow">CHI TIẾT / WEB-03</span><a class="close-link" href="#workspace">Về bảng ×</a></div>
+    <span class="group-tag group-web">Thiết kế Web</span>
+    <h2 id="detail-web-03-title">Kiểm tra semantic HTML</h2>
+    <p>Đối chiếu cấu trúc HTML với ý nghĩa của header, nav, main, section và article.</p>
+    <dl class="detail-data">
+      <div><dt>Mã công việc</dt><dd>WEB-03</dd></div>
+      <div><dt>Nhóm môn học</dt><dd>Thiết kế Web</dd></div>
+      <div><dt>Trạng thái</dt><dd>Hoàn tất</dd></div>
+      <div><dt>Hạn dự kiến</dt><dd><time datetime="2026-11-16">16/11/2026</time></dd></div>
+      <div><dt>Mức ưu tiên</dt><dd>Vừa</dd></div>
+      <div><dt>Thời lượng dự kiến</dt><dd>30 phút</dd></div>
+    </dl>
+    <section class="detail-steps" aria-labelledby="steps-web-03"><h3 id="steps-web-03">Kết quả mong đợi</h3><ul><li>Rà lại thứ bậc heading.</li><li>Đối chiếu label và input trong form.</li></ul></section>
+    <p class="detail-note">Nội dung mẫu để xem tham khảo. Thông tin và trạng thái không được cập nhật từ biểu mẫu.</p>
+    <a class="button primary" href="#workspace">Trở về bảng công việc ↗</a>
+  </article>
+</section>
+<section class="task-detail" id="task-csdl-01" aria-labelledby="detail-csdl-01-title">
+  <a class="detail-backdrop" href="#workspace" aria-label="Đóng chi tiết Thiết kế sơ đồ ERD"></a>
+  <article class="detail-panel">
+    <div class="detail-top"><span class="eyebrow">CHI TIẾT / CSDL-01</span><a class="close-link" href="#workspace">Về bảng ×</a></div>
+    <span class="group-tag group-data">Cơ sở dữ liệu</span>
+    <h2 id="detail-csdl-01-title">Thiết kế sơ đồ ERD</h2>
+    <p>Phác thảo các thực thể và quan hệ cho bài tập thư viện sách. Chỉ là nội dung bài học, ứng dụng này không kết nối cơ sở dữ liệu.</p>
+    <dl class="detail-data">
+      <div><dt>Mã công việc</dt><dd>CSDL-01</dd></div>
+      <div><dt>Nhóm môn học</dt><dd>Cơ sở dữ liệu</dd></div>
+      <div><dt>Trạng thái</dt><dd>Chưa bắt đầu</dd></div>
+      <div><dt>Hạn dự kiến</dt><dd><time datetime="2026-11-20">20/11/2026</time></dd></div>
+      <div><dt>Mức ưu tiên</dt><dd>Vừa</dd></div>
+      <div><dt>Thời lượng dự kiến</dt><dd>60 phút</dd></div>
+    </dl>
+    <section class="detail-steps" aria-labelledby="steps-csdl-01"><h3 id="steps-csdl-01">Kết quả mong đợi</h3><ul><li>Liệt kê thực thể và thuộc tính.</li><li>Ghi bội số của từng quan hệ.</li></ul></section>
+    <p class="detail-note">Nội dung mẫu để xem tham khảo. Thông tin và trạng thái không được cập nhật từ biểu mẫu.</p>
+    <a class="button primary" href="#workspace">Trở về bảng công việc ↗</a>
+  </article>
+</section>
+<section class="task-detail" id="task-csdl-02" aria-labelledby="detail-csdl-02-title">
+  <a class="detail-backdrop" href="#workspace" aria-label="Đóng chi tiết Chuẩn hóa lược đồ"></a>
+  <article class="detail-panel">
+    <div class="detail-top"><span class="eyebrow">CHI TIẾT / CSDL-02</span><a class="close-link" href="#workspace">Về bảng ×</a></div>
+    <span class="group-tag group-data">Cơ sở dữ liệu</span>
+    <h2 id="detail-csdl-02-title">Chuẩn hóa lược đồ</h2>
+    <p>Ôn phụ thuộc hàm và phân rã lược đồ theo ví dụ trên lớp.</p>
+    <dl class="detail-data">
+      <div><dt>Mã công việc</dt><dd>CSDL-02</dd></div>
+      <div><dt>Nhóm môn học</dt><dd>Cơ sở dữ liệu</dd></div>
+      <div><dt>Trạng thái</dt><dd>Đang thực hiện</dd></div>
+      <div><dt>Hạn dự kiến</dt><dd><time datetime="2026-11-21">21/11/2026</time></dd></div>
+      <div><dt>Mức ưu tiên</dt><dd>Cao</dd></div>
+      <div><dt>Thời lượng dự kiến</dt><dd>50 phút</dd></div>
+    </dl>
+    <section class="detail-steps" aria-labelledby="steps-csdl-02"><h3 id="steps-csdl-02">Kết quả mong đợi</h3><ul><li>Xác định khóa ứng viên.</li><li>Kiểm tra điều kiện 1NF, 2NF và 3NF.</li></ul></section>
+    <p class="detail-note">Nội dung mẫu để xem tham khảo. Thông tin và trạng thái không được cập nhật từ biểu mẫu.</p>
+    <a class="button primary" href="#workspace">Trở về bảng công việc ↗</a>
+  </article>
+</section>
+<section class="task-detail" id="task-csdl-03" aria-labelledby="detail-csdl-03-title">
+  <a class="detail-backdrop" href="#workspace" aria-label="Đóng chi tiết Ôn khóa chính &amp; khóa ngoại"></a>
+  <article class="detail-panel">
+    <div class="detail-top"><span class="eyebrow">CHI TIẾT / CSDL-03</span><a class="close-link" href="#workspace">Về bảng ×</a></div>
+    <span class="group-tag group-data">Cơ sở dữ liệu</span>
+    <h2 id="detail-csdl-03-title">Ôn khóa chính &amp; khóa ngoại</h2>
+    <p>Viết lại khái niệm khóa chính, khóa ngoại và ràng buộc tham chiếu bằng ví dụ của riêng mình.</p>
+    <dl class="detail-data">
+      <div><dt>Mã công việc</dt><dd>CSDL-03</dd></div>
+      <div><dt>Nhóm môn học</dt><dd>Cơ sở dữ liệu</dd></div>
+      <div><dt>Trạng thái</dt><dd>Hoàn tất</dd></div>
+      <div><dt>Hạn dự kiến</dt><dd><time datetime="2026-11-15">15/11/2026</time></dd></div>
+      <div><dt>Mức ưu tiên</dt><dd>Thấp</dd></div>
+      <div><dt>Thời lượng dự kiến</dt><dd>25 phút</dd></div>
+    </dl>
+    <section class="detail-steps" aria-labelledby="steps-csdl-03"><h3 id="steps-csdl-03">Kết quả mong đợi</h3><ul><li>Viết một ví dụ về khóa chính.</li><li>Giải thích quan hệ giữa hai bảng.</li></ul></section>
+    <p class="detail-note">Nội dung mẫu để xem tham khảo. Thông tin và trạng thái không được cập nhật từ biểu mẫu.</p>
+    <a class="button primary" href="#workspace">Trở về bảng công việc ↗</a>
+  </article>
+</section>
+<section class="task-detail" id="task-hoc-01" aria-labelledby="detail-hoc-01-title">
+  <a class="detail-backdrop" href="#workspace" aria-label="Đóng chi tiết Lập kế hoạch tuần"></a>
+  <article class="detail-panel">
+    <div class="detail-top"><span class="eyebrow">CHI TIẾT / HOC-01</span><a class="close-link" href="#workspace">Về bảng ×</a></div>
+    <span class="group-tag group-study">Kỹ năng học</span>
+    <h2 id="detail-hoc-01-title">Lập kế hoạch tuần</h2>
+    <p>Chia các bài học tuần này thành những phiên tập trung ngắn với kết quả cụ thể.</p>
+    <dl class="detail-data">
+      <div><dt>Mã công việc</dt><dd>HOC-01</dd></div>
+      <div><dt>Nhóm môn học</dt><dd>Kỹ năng học</dd></div>
+      <div><dt>Trạng thái</dt><dd>Chưa bắt đầu</dd></div>
+      <div><dt>Hạn dự kiến</dt><dd><time datetime="2026-11-17">17/11/2026</time></dd></div>
+      <div><dt>Mức ưu tiên</dt><dd>Vừa</dd></div>
+      <div><dt>Thời lượng dự kiến</dt><dd>20 phút</dd></div>
+    </dl>
+    <section class="detail-steps" aria-labelledby="steps-hoc-01"><h3 id="steps-hoc-01">Kết quả mong đợi</h3><ul><li>Chọn ba mục tiêu quan trọng.</li><li>Ước lượng thời gian cho mỗi phiên.</li></ul></section>
+    <p class="detail-note">Nội dung mẫu để xem tham khảo. Thông tin và trạng thái không được cập nhật từ biểu mẫu.</p>
+    <a class="button primary" href="#workspace">Trở về bảng công việc ↗</a>
+  </article>
+</section>
+<section class="task-detail" id="task-hoc-02" aria-labelledby="detail-hoc-02-title">
+  <a class="detail-backdrop" href="#workspace" aria-label="Đóng chi tiết Đọc tài liệu tiếng Anh"></a>
+  <article class="detail-panel">
+    <div class="detail-top"><span class="eyebrow">CHI TIẾT / HOC-02</span><a class="close-link" href="#workspace">Về bảng ×</a></div>
+    <span class="group-tag group-study">Kỹ năng học</span>
+    <h2 id="detail-hoc-02-title">Đọc tài liệu tiếng Anh</h2>
+    <p>Đọc một phần tài liệu môn học và viết lại ý chính bằng tiếng Việt.</p>
+    <dl class="detail-data">
+      <div><dt>Mã công việc</dt><dd>HOC-02</dd></div>
+      <div><dt>Nhóm môn học</dt><dd>Kỹ năng học</dd></div>
+      <div><dt>Trạng thái</dt><dd>Đang thực hiện</dd></div>
+      <div><dt>Hạn dự kiến</dt><dd><time datetime="2026-11-18">18/11/2026</time></dd></div>
+      <div><dt>Mức ưu tiên</dt><dd>Vừa</dd></div>
+      <div><dt>Thời lượng dự kiến</dt><dd>35 phút</dd></div>
+    </dl>
+    <section class="detail-steps" aria-labelledby="steps-hoc-02"><h3 id="steps-hoc-02">Kết quả mong đợi</h3><ul><li>Ghi năm thuật ngữ mới.</li><li>Tóm tắt nội dung trong một đoạn ngắn.</li></ul></section>
+    <p class="detail-note">Nội dung mẫu để xem tham khảo. Thông tin và trạng thái không được cập nhật từ biểu mẫu.</p>
+    <a class="button primary" href="#workspace">Trở về bảng công việc ↗</a>
+  </article>
+</section>
+<section class="task-detail" id="task-hoc-03" aria-labelledby="detail-hoc-03-title">
+  <a class="detail-backdrop" href="#workspace" aria-label="Đóng chi tiết Tổng kết ghi chú"></a>
+  <article class="detail-panel">
+    <div class="detail-top"><span class="eyebrow">CHI TIẾT / HOC-03</span><a class="close-link" href="#workspace">Về bảng ×</a></div>
+    <span class="group-tag group-study">Kỹ năng học</span>
+    <h2 id="detail-hoc-03-title">Tổng kết ghi chú</h2>
+    <p>Sắp xếp ghi chú cũ thành ba ý chính và những câu hỏi cần ôn tiếp.</p>
+    <dl class="detail-data">
+      <div><dt>Mã công việc</dt><dd>HOC-03</dd></div>
+      <div><dt>Nhóm môn học</dt><dd>Kỹ năng học</dd></div>
+      <div><dt>Trạng thái</dt><dd>Hoàn tất</dd></div>
+      <div><dt>Hạn dự kiến</dt><dd><time datetime="2026-11-16">16/11/2026</time></dd></div>
+      <div><dt>Mức ưu tiên</dt><dd>Thấp</dd></div>
+      <div><dt>Thời lượng dự kiến</dt><dd>20 phút</dd></div>
+    </dl>
+    <section class="detail-steps" aria-labelledby="steps-hoc-03"><h3 id="steps-hoc-03">Kết quả mong đợi</h3><ul><li>Gom các ý trùng nhau.</li><li>Đánh dấu câu hỏi cần hỏi trên lớp.</li></ul></section>
+    <p class="detail-note">Nội dung mẫu để xem tham khảo. Thông tin và trạng thái không được cập nhật từ biểu mẫu.</p>
+    <a class="button primary" href="#workspace">Trở về bảng công việc ↗</a>
+  </article>
+</section>
+</body>
+</html>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Cầu dây lúc bình minh</title>
+  <desc id="desc">Minh họa kiến trúc tự vẽ: Dây cầu mở thành những đường chéo giữa nền trời hồng.</desc>
+  <rect width="800" height="600" fill="#e6bbb0"/>
+  <circle cx="640" cy="122" r="53" fill="#f8e4b7"/>
+  <path d="M0 420Q200 375 400 423T800 402V600H0" fill="#626a75" opacity=".18"/>
+  <path d="M0 442H800V600H0Z" fill="#819ca3"/><path d="M40 401H768" stroke="#5f6672" stroke-width="24"/><path d="M282 478V157H310V478M531 478V201H556V478" fill="none" stroke="#626a75" stroke-width="13"/><path d="M297 171 55 389M544 212 295 389" stroke="#eee1c8" stroke-width="3"/><path d="M297 171 110 389M544 212 350 389" stroke="#eee1c8" stroke-width="3"/><path d="M297 171 165 389M544 212 405 389" stroke="#eee1c8" stroke-width="3"/><path d="M297 171 220 389M544 212 460 389" stroke="#eee1c8" stroke-width="3"/><path d="M297 171 355 389M544 212 595 389" stroke="#eee1c8" stroke-width="3"/><path d="M297 171 410 389M544 212 650 389" stroke="#eee1c8" stroke-width="3"/><path d="M80 520H400M435 552H720" stroke="#b3bebb" stroke-width="5"/>
+  <path d="M25 25H775V575H25Z" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="2"/>
+</svg>

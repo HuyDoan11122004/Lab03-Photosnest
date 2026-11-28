@@ -1,0 +1,10 @@
+# Báo cáo chỉ lưu cục bộ, không đưa lên GitHub.
+/Report/
+
+# Tài liệu đề bài và gói source mẫu chỉ lưu cục bộ.
+/WDLab03 - PhotoNest_App_Offline.zip
+/WDLab03 - HTML CSS Management Applications (Instruction).pdf
+/WDLab03 - HTML CSS Management Applications (Requirement).pdf
+
+# Ghi chú thay đổi chỉ lưu cục bộ.
+/CHANGES.md

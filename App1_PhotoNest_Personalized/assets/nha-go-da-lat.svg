@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Nhà gỗ trên đồi</title>
+  <desc id="desc">Minh họa kiến trúc tự vẽ: Nếp nhà gỗ nép giữa những tán thông trên triền dốc.</desc>
+  <rect width="800" height="600" fill="#b9c9b0"/>
+  <circle cx="640" cy="122" r="53" fill="#f8e4b7"/>
+  <path d="M0 420Q200 375 400 423T800 402V600H0" fill="#76594a" opacity=".18"/>
+  <path d="M0 350 250 265 540 360 800 290V600H0" fill="#8caa8b"/><path d="M215 300H612V473H215Z" fill="#9a7150"/><path d="M160 306 405 154 660 306Z" fill="#555a4c"/><path d="M262 340H338V420H262ZM459 340H548V420H459Z" fill="#c9d4b5"/><path d="M372 345H430V474H372Z" fill="#4e574b"/><path d="M211 330H614M211 356H614M211 384H614M211 441H614" stroke="#765d46" stroke-width="5"/><path d="M60 400 117 184 177 400ZM630 440 694 142 768 440Z" fill="#476752"/><path d="M117 365V500M695 381V520" stroke="#655c48" stroke-width="12"/><path d="M358 600 382 474H425L469 600" fill="#c1ba98"/>
+  <path d="M25 25H775V575H25Z" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="2"/>
+</svg>

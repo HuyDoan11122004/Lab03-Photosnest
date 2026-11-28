@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Cầu vòm mùa thu</title>
+  <desc id="desc">Minh họa kiến trúc tự vẽ: Ba nhịp vòm soi xuống mặt nước xanh lặng.</desc>
+  <rect width="800" height="600" fill="#e6c59f"/>
+  <circle cx="640" cy="122" r="53" fill="#f8e4b7"/>
+  <path d="M0 420Q200 375 400 423T800 402V600H0" fill="#aa7858" opacity=".18"/>
+  <path d="M0 365H800V600H0Z" fill="#81a8a4"/><path d="M52 330H750V462H698V395A75 75 0 0 0 548 395V462H492V395A75 75 0 0 0 342 395V462H286V395A75 75 0 0 0 136 395V462H52Z" fill="#b38360"/><path d="M35 329H765M35 309H765" stroke="#805b47" stroke-width="10"/><path d="M55 285V328" stroke="#805b47" stroke-width="7"/><path d="M94 285V328" stroke="#805b47" stroke-width="7"/><path d="M133 285V328" stroke="#805b47" stroke-width="7"/><path d="M172 285V328" stroke="#805b47" stroke-width="7"/><path d="M211 285V328" stroke="#805b47" stroke-width="7"/><path d="M250 285V328" stroke="#805b47" stroke-width="7"/><path d="M289 285V328" stroke="#805b47" stroke-width="7"/><path d="M328 285V328" stroke="#805b47" stroke-width="7"/><path d="M367 285V328" stroke="#805b47" stroke-width="7"/><path d="M406 285V328" stroke="#805b47" stroke-width="7"/><path d="M445 285V328" stroke="#805b47" stroke-width="7"/><path d="M484 285V328" stroke="#805b47" stroke-width="7"/><path d="M523 285V328" stroke="#805b47" stroke-width="7"/><path d="M562 285V328" stroke="#805b47" stroke-width="7"/><path d="M601 285V328" stroke="#805b47" stroke-width="7"/><path d="M640 285V328" stroke="#805b47" stroke-width="7"/><path d="M679 285V328" stroke="#805b47" stroke-width="7"/><path d="M718 285V328" stroke="#805b47" stroke-width="7"/><path d="M150 502H320M382 526H670M229 565H510" stroke="#b7cbc1" stroke-width="4"/>
+  <path d="M25 25H775V575H25Z" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="2"/>
+</svg>

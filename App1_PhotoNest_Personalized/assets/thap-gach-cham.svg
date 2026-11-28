@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Tháp gạch Chăm</title>
+  <desc id="desc">Minh họa kiến trúc tự vẽ: Từng tầng gạch đỏ vươn lên giữa nền xanh của cỏ cây.</desc>
+  <rect width="800" height="600" fill="#bfc9b1"/>
+  <circle cx="640" cy="122" r="53" fill="#f8e4b7"/>
+  <path d="M0 420Q200 375 400 423T800 402V600H0" fill="#ac6247" opacity=".18"/>
+  <path d="M0 466Q400 405 800 460V600H0" fill="#879b73"/><path d="M245 480 265 299H535L555 480Z" fill="#a95e43"/><path d="M273 298 295 224H505L527 298Z" fill="#b96d4c"/><path d="M306 224 329 166H471L495 224Z" fill="#b26a49"/><path d="M341 166 359 119H441L459 166Z" fill="#a96043"/><path d="M365 480V391A35 35 0 0 1 435 391V480Z" fill="#643e31"/><path d="M251 462H549M257 432H360M440 432H544M267 326H533M286 267H514M318 198H484" stroke="#cc8b62" stroke-width="6"/><path d="M294 339V469M506 339V469" stroke="#8d4e3b" stroke-width="12"/>
+  <path d="M25 25H775V575H25Z" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="2"/>
+</svg>
